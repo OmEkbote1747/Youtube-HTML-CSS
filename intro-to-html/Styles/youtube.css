@@ -1,0 +1,58 @@
+.thumbnail {
+        width: 300px;
+        display: block;
+            }
+
+    .search-bar {
+        display: block;
+            }
+
+    .video-title {
+        font-size: 16px;
+        font-weight: bold;
+        line-height: 24px;
+        margin-top: 0px;
+    }
+
+    .video-stats {
+        font-size: 14px;
+        color: rgb(96, 96, 96);
+        margin-bottom: 20px;
+    }
+
+    .video-author {
+        color: rgb(96, 96, 96);
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .video-preview {
+        display: inline-block;
+        width: 300px;
+        vertical-align: top;
+        margin-right: 15px;
+    }
+
+    .channel-pictures {
+        display: inline-block;
+        width: 50px;
+        vertical-align: top;
+    }
+
+    .video-info {
+        display: inline-block;
+        width: 200px;
+    }
+    
+    .profile-picture {
+        width: 75%;
+        border-radius: 50px;
+    }
+
+    .thumbnail-row {
+        margin-bottom: 12px;
+    }
+
+    p {
+    
+    }
